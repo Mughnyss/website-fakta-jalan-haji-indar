@@ -1,0 +1,410 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+
+  background-image: url("../sejarah-jalan-haji-indar-images/image/perkembangan.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.4);
+  z-index: 0;
+}
+
+.text-center > p {
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+}
+
+.text-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.wrapper {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+/* FOR NAV */
+
+.nav-card ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  justify-content: center;
+}
+
+.nav-card a {
+  text-decoration: none;
+  display: block;
+  padding: 20px;
+  background-color: rgba(249, 106, 227, 0.664);
+  border-radius: 12px;
+  color: rgb(42, 11, 87);
+  transition: 0.3s;
+}
+
+.nav-card a:hover {
+  background-color: rgba(137, 43, 226, 0.292);
+  color: rgb(255, 255, 255);
+}
+
+.nav-card a:active {
+  background-color: rgba(137, 43, 226, 0.292);
+}
+
+#awal-mula {
+  padding-top: 30px;
+  padding-bottom: 50px;
+}
+
+/* nav card for laptop */
+
+@media (min-width: 601px) {
+  .nav-card ul {
+    gap: 24px;
+  }
+
+  .nav-card a {
+    display: flex;
+    width: 260px;
+    height: 150px;
+    padding: 24px 20px;
+    font-size: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .text-center h1 {
+    font-size: 42px;
+  }
+
+  .text-center > p {
+    font-size: 20px;
+    max-width: 1000px;
+    line-height: 1.5;
+  }
+}
+
+.content-row {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 30px;
+  padding: 0 40px;
+}
+
+.text-content {
+  flex: 1;
+  max-width: 800px;
+  height: 590px;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+/* TEXT SIZE */
+
+.text-content h2 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.text-content p {
+  text-align: LEFT;
+  font-size: 22px;
+  line-height: 1.6;
+}
+
+.image {
+  flex: 0 0 auto;
+}
+
+.content-row.reverse {
+  flex-direction: row-reverse;
+}
+
+section:has(.content-row) {
+  margin: 30px 20px 40px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  margin: 30px 20px 40px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.image img {
+  width: 450px;
+  height: 640px;
+  object-fit: cover;
+}
+
+.text-content h2 {
+  margin-bottom: 16px;
+}
+
+section {
+  padding: 40px;
+}
+
+/* RESPONSIVE FOR PHONE */
+
+@media (max-width: 600px) {
+  .nav-card ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-card a {
+    width: 250px;
+    text-align: center;
+  }
+
+  .text-center h1 {
+    font-size: 28px;
+  }
+
+  .text-center > p {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .nav-card {
+    margin-top: 10px;
+  }
+
+  .content-row,
+  .content-row.reverse {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0;
+    gap: 14px;
+  }
+
+  .text-content {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .image {
+    width: auto;
+    min-width: 0;
+    text-align: center;
+  }
+
+  .image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .content-row {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    column-gap: 8px;
+    row-gap: 2px;
+    align-items: start;
+  }
+
+  .content-row .text-content h2 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+
+  .content-row .image {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .content-row .image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .content-row .text-content {
+    display: contents;
+  }
+
+  .content-row .text-content h2 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+
+  .content-row .text-content p:not(.text-continuation) {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 13px;
+    line-height: 1.15;
+    letter-spacing: 0.1px;
+    text-align: left;
+    margin-top: 0;
+  }
+
+  .content-row .text-content .text-continuation {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    align-self: start;
+    width: 100%;
+    margin-top: -12px;
+    padding: 0 4px;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: justify;
+  }
+
+  #terbentuknya-jalan .text-continuation {
+    margin-top: 2px;
+  }
+
+  /* KHUSUS SECTION 3 */
+  #perkembangan .content-row .image {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+  }
+
+  #perkembangan .content-row .image img {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    object-fit: contain;
+  }
+
+  #perkembangan .content-row .text-content p:not(.text-continuation) {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin-top: 0px;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: justify;
+  }
+
+  /* NAVBAR SAAT DI-SCROLL PADA PHONE */
+
+  .nav-card.scrolled ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3px;
+    padding: 0 5px;
+  }
+
+  .nav-card.scrolled li {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .nav-card.scrolled a {
+    display: flex;
+    width: 100%;
+    min-height: 48px;
+    padding: 6px 3px;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    line-height: 1.3;
+    text-align: center;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}
+
+.nav-card {
+  transition: all 0.3s ease;
+}
+
+.nav-card.scrolled {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(137, 43, 226, 0.292);
+  backdrop-filter: blur(15px);
+  padding: 0;
+}
+
+.nav-card.scrolled ul {
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-card.scrolled a {
+  width: auto;
+  height: auto;
+  padding: 12px 20px;
+  background: transparent;
+  border-radius: 8px;
+}
+
+/* PERBAIKAN NAVBAR PHONE SAAT SCROLL */
+@media (max-width: 600px) {
+  .nav-card.scrolled {
+    top: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-card.scrolled ul {
+    gap: 3px;
+    padding: 0 5px;
+  }
+
+  .nav-card.scrolled li {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .nav-card.scrolled a {
+    width: 100%;
+    min-height: 48px;
+    padding: 6px 2px;
+    font-size: 11px;
+    line-height: 1.3;
+    text-align: center;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}
