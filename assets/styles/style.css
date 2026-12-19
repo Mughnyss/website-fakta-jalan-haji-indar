@@ -172,11 +172,6 @@ section:has(.content-row) {
   background-color: white;
   border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
-  margin: 30px 20px 40px;
-  padding: 40px;
-  background-color: white;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
 .image img {
@@ -338,17 +333,9 @@ section {
 
   /* NAVBAR SAAT DI-SCROLL PADA PHONE */
 
-  .nav-card.scrolled ul {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    gap: 3px;
-    padding: 0 5px;
-  }
-
   .nav-card.scrolled li {
-    flex: 1;
+    flex: 1 1 0;
+    min-width: 0;
     min-width: 0;
   }
 
@@ -356,10 +343,10 @@ section {
     display: flex;
     width: 100%;
     min-height: 48px;
-    padding: 6px 3px;
+    padding: 6px 1px;
     align-items: center;
     justify-content: center;
-    font-size: 11px;
+    font-size: 9px;
     line-height: 1.3;
     text-align: center;
     overflow-wrap: normal;
@@ -382,16 +369,10 @@ section {
   padding: 0;
 }
 
-.nav-card.scrolled ul {
-  flex-direction: row;
-  justify-content: center;
-  gap: 30px;
-}
-
 .nav-card.scrolled a {
   width: auto;
   height: auto;
-  padding: 12px 20px;
+  padding: 6px 1px;
   background: transparent;
   border-radius: 8px;
 }
@@ -402,26 +383,45 @@ section {
     top: 0;
     margin: 0;
     padding: 0;
+    left: 0;
+    right: 0;
+    width: auto;
   }
 
   .nav-card.scrolled ul {
-    gap: 3px;
-    padding: 0 5px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
   }
 
   .nav-card.scrolled li {
-    flex: 1;
+    flex: 1 1 0;
     min-width: 0;
   }
 
   .nav-card.scrolled a {
     width: 100%;
     min-height: 48px;
-    padding: 6px 2px;
-    font-size: 11px;
+    padding: 6px 1px;
+    font-size: 9px;
     line-height: 1.3;
     text-align: center;
-    overflow-wrap: normal;
+    overflow-wrap: anywhere;
     word-break: normal;
+    box-sizing: border-box;
+  }
+
+  .nav-card.scrolled {
+    box-sizing: border-box;
+    max-width: 100vw;
+  }
+
+  .nav-card.scrolled ul {
+    box-sizing: border-box;
+    max-width: 100%;
   }
 }
