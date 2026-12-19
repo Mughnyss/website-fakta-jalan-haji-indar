@@ -4,6 +4,22 @@
   padding: 0;
 }
 
+footer {
+  padding: 20px;
+  color: rgba(255, 255, 255, 0.61);
+  background-color: #a2c1efe0;
+  text-align: center;
+  font-weight: bold;
+}
+
+footer a {
+  color: #3700ff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #932f6a;
+}
 .container {
   min-height: 100vh;
   display: flex;
