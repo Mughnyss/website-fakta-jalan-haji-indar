@@ -352,6 +352,17 @@ section {
     overflow-wrap: normal;
     word-break: normal;
   }
+
+  aside {
+    max-width: 100%;
+  }
+
+  aside img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
 }
 
 .nav-card {
