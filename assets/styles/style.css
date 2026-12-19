@@ -6,19 +6,10 @@
 
 footer {
   padding: 20px;
-  color: rgba(255, 255, 255, 0.61);
+  color: #932f6a;
   background-color: #a2c1efe0;
   text-align: center;
   font-weight: bold;
-}
-
-footer a {
-  color: #3700ff;
-  text-decoration: none;
-}
-
-footer a:hover {
-  color: #932f6a;
 }
 
 .container {
@@ -190,6 +181,41 @@ section {
   padding: 40px;
 }
 
+aside {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 30px 20px 40px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+aside img {
+  width: 280px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.aside-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.aside-content h2 {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.aside-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
 /* RESPONSIVE FOR PHONE */
 
 @media (max-width: 600px) {
@@ -356,14 +382,35 @@ section {
   }
 
   aside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin: 20px;
+    padding: 20px;
     max-width: 100%;
   }
 
   aside img {
     display: block;
     width: 100%;
-    max-width: 100%;
+    max-width: 280px;
     height: auto;
+    align-self: center;
+  }
+
+  .aside-content {
+    width: 100%;
+  }
+
+  .aside-content h2 {
+    font-size: 22px;
+  }
+
+  .aside-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: left;
   }
 }
 
