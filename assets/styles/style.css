@@ -20,6 +20,7 @@ footer a {
 footer a:hover {
   color: #932f6a;
 }
+
 .container {
   min-height: 100vh;
   display: flex;
